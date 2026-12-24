@@ -13,8 +13,8 @@
 </p>
 
 [![GitHub](https://img.shields.io/badge/GitHub-BiswadeepInfinity-181717?style=flat-square&logo=github)](https://github.com/BiswadeepInfinity)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:your.email@example.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)]([https://linkedin.com](https://www.linkedin.com/in/biswadeep-chakraborty-45997b226/))
+[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=flat-square&logo=gmail&logoColor=white)](biswadeep498@gmail.com)
 
 </div>
 
