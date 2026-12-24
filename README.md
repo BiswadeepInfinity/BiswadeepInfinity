@@ -1,7 +1,7 @@
 <div align="center">
 
 # Biswadeep Chakraborty
-### Systems & Neurotech Engineer
+### Systems & Machine Learning Engineer
 
 <!-- Clean Typing Tagline -->
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Systems+Engineering+%26+Neurotechnology;Python+(Primary)+%26+C+(Systems)+Specialist;C.+elegans+Synapse+Prediction;Flagship+Projects%3A+RT-GNN+%26+CVRS+Pathfinding" alt="Typing SVG" />
